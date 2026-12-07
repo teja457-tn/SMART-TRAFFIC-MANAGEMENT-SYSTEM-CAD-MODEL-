@@ -1,0 +1,6 @@
+{
+  "name": "Smart Traffic CAD Designer",
+  "description": "An interactive engineering CAD model designer and simulation workspace for IoT-based Smart Traffic Management systems featuring multi-angle camera placements and emergency alert integrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
